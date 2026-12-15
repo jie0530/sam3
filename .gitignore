@@ -1,0 +1,23 @@
+
+# Bajie deployment: generated files and model assets stay out of Git.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+*.so
+*.o
+*.a
+*.whl
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+.env
+*.local.json
+/checkpoints/
+/cache/
+/runs/
+/outputs/
